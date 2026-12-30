@@ -1,5 +1,6 @@
 package tech.oliver.orderworkerms;
 
+import org.springframework.test.annotation.DirtiesContext;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 import org.testcontainers.containers.localstack.LocalStackContainer;
@@ -19,6 +20,7 @@ import static tech.oliver.orderworkerms.consumer.OrderConsumer.ORDER_CONFIRMED_Q
 import static tech.oliver.orderworkerms.producer.ShippingProducer.SHIPPING_QUEUE;
 
 @Testcontainers
+@DirtiesContext
 public class ContainersConfig {
 
     @Container

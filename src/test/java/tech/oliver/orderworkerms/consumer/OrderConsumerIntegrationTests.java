@@ -27,7 +27,7 @@ import static tech.oliver.orderworkerms.producer.ShippingProducer.SHIPPING_QUEUE
 
 @Import(ServiceConnectionConfig.class)
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-public class OrderConsumerIT extends ContainersConfig {
+public class OrderConsumerIntegrationTests extends ContainersConfig {
 
     @Autowired
     private SqsTemplate sqsTemplate;

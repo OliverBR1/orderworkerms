@@ -3,11 +3,10 @@ package tech.oliver.orderworkerms;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.annotation.Import;
-import org.testcontainers.utility.TestcontainersConfiguration;
 
-@Import(TestcontainersConfiguration.class)
+@Import(ServiceConnectionConfig.class)
 @SpringBootTest
-class OrderworkermsApplicationTests {
+class OrderworkermsApplicationTests extends ContainersConfig {
 
 	@Test
 	void contextLoads() {
